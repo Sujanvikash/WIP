@@ -194,7 +194,7 @@ function EditClientForm({ initialData, onClose, onSave, hasMilestones = false })
             </div>
           ) : (
             <div>
-              <p className="text-[13px] font-medium text-text mb-2">Current Status</p>
+              <p className="text-[13px] font-medium text-text mb-2">bla bla</p>
               <div className="flex gap-2">
                 {paymentStatuses.map((status) => (
                   <button
